@@ -114,6 +114,7 @@ Thanks to our main contributors
 * [Phind](https://phindai.org/) - AI search engine optimized for developers and technical questions.
 * [Search.com](https://www.search.com) - Search the Web by searching the best engines from one place.
 * [Wolfram Alpha](https://www.wolframalpha.com) - Wolfram Alpha is a computational knowledge engine (answer engine) developed by Wolfram Alpha. It will compute expert-level answers using Wolfram’s breakthrough
+* [SpecStream](https://specstream.ai/data) : Live web search and 13.8M+ structured public datasets covering global companies, domains, patent innovators, and nonprofits with source URLs.
 algorithms, knowledgebase and AI technology.
 * [Yahoo! Search](https://www.yahoo.com) -  The search engine that helps you find exactly what you're looking for.
 * [YOU](https://you.com) - AI search engine.
